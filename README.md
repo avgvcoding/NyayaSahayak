@@ -4,6 +4,20 @@ NyayaSahayak is a full-stack AI legal assistance chatbot for India built around 
 
 **Disclaimer:** This chatbot provides general legal information and is not a substitute for a professional lawyer.
 
+## Demo screenshots
+
+### Homepage
+
+![NyayaSahayak homepage](demo_images/homepage.png)
+
+### Chat page
+
+![NyayaSahayak chat page](demo_images/chat-page.png)
+
+### About page
+
+![NyayaSahayak about page](demo_images/about-page.png)
+
 ## What is included
 
 - FastAPI backend for chat, retrieval, and health checks
